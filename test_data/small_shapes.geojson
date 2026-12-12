@@ -1,0 +1,7 @@
+{"type": "FeatureCollection", "features": [
+{"type": "Feature", "properties": {"STATEFP": "53", "GEOID": "53001", "NAME": "Alpha", "ALAND": 5179976.22}, "geometry": {"type": "Polygon", "coordinates": [[[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]]]}},
+{"type": "Feature", "properties": {"STATEFP": "53", "GEOID": "53003", "NAME": "Beta", "ALAND": 7769964.33}, "geometry": {"type": "Polygon", "coordinates": [[[1, 0], [2, 0], [2, 1], [1, 1], [1, 0]]]}},
+{"type": "Feature", "properties": {"STATEFP": "53", "GEOID": "53005", "NAME": "Gamma", "ALAND": 12949940.549999999}, "geometry": {"type": "Polygon", "coordinates": [[[2, 0], [3, 0], [3, 1], [2, 1], [2, 0]]]}},
+{"type": "Feature", "properties": {"STATEFP": "53", "GEOID": "53099", "NAME": "Extra", "ALAND": 2589988.11}, "geometry": {"type": "Polygon", "coordinates": [[[3, 0], [4, 0], [4, 1], [3, 1], [3, 0]]]}},
+{"type": "Feature", "properties": {"STATEFP": "41", "GEOID": "41001", "NAME": "Baker", "ALAND": 10359952.44}, "geometry": {"type": "Polygon", "coordinates": [[[4, 0], [5, 0], [5, 1], [4, 1], [4, 0]]]}}
+]}
